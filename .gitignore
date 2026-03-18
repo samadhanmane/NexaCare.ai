@@ -1,0 +1,13 @@
+notepad .gitignore
+```
+
+Make sure it contains:
+```
+node_modules/
+.next/
+frontend/node_modules/
+frontend/.next/
+backend/node_modules/
+ml-service/node_modules/
+.env
+.env.local
